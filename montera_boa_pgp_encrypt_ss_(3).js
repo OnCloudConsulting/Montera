@@ -213,9 +213,9 @@ define(['N/file', 'N/pgp', 'N/runtime', 'N/search', 'N/crypto', 'N/encode', 'N/l
         }
 
         function execute() {
-            if (runtime.accountId !== '11644077_SB1') {
-                throw new Error('This script is configured for Montera sandbox 11644077_SB1.');
-            }
+            // if (runtime.accountId !== '11644077') {
+            //     throw new Error('This script is configured for Montera sandbox 11644077_SB1.');
+            // }
             const bankKey = pgp.loadKeyFromSecret({ secret: { scriptId: publicKeySecret } });
             const signingKey = loadSigningKey();
 
